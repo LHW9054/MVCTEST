@@ -1,0 +1,12 @@
+# db.properties にコピーして使います（db.properties は Git に含めません）
+# 1) DB をインストールせずに試す場合（H2）
+db.driver=org.h2.Driver
+db.url=jdbc:h2:mem:store;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1;INIT=RUNSCRIPT FROM 'classpath:schema.sql'
+db.user=sa
+db.password=
+
+# 2) PostgreSQL を使う場合（schema.sql を先に実行）
+# db.driver=org.postgresql.Driver
+# db.url=jdbc:postgresql://localhost:5432/testdb
+# db.user=
+# db.password=

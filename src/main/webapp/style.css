@@ -1,0 +1,55 @@
+:root { --navy: #14213d; --blue: #004d98; --red: #a50044; --gold: #edbb00; --line: #e3e6ee; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; font-family: "BIZ UDPGothic", "Hiragino Sans", "Yu Gothic", sans-serif; color: var(--navy); background: #f5f6fa; }
+a { color: var(--blue); }
+
+/* ヘッダー・フッター */
+.header-container { display: flex; align-items: center; height: 64px; padding: 0 32px; color: #fff; background: linear-gradient(90deg, var(--blue), var(--red)); }
+.header-left, .header-right { flex: 1; font-size: 14px; }
+.header-center a { color: #fff; font-size: 24px; font-weight: bold; text-decoration: none; }
+.header-right { text-align: right; }
+.header-right a { margin-left: 20px; color: #fff; text-decoration: none; }
+.header-right a:hover { color: var(--gold); }
+.footer-container { margin-top: 48px; padding: 16px; text-align: center; font-size: 13px; color: #7b8296; }
+
+/* ログイン・会員登録 */
+body.auth { padding: 48px 16px; background: var(--navy) url('./resource/image/wallpaper.png') center / cover fixed; }
+.auth-title { margin-bottom: 20px; text-align: center; color: #fff; text-shadow: 0 2px 8px rgba(0, 0, 0, .6); }
+.auth-title h1 { margin: 0; font-size: 44px; }
+.auth-title p { margin: 4px 0 0; color: var(--gold); font-weight: bold; }
+.focus_mid { width: 380px; max-width: 100%; margin: 0 auto; padding: 28px; background: #fff; border-radius: 12px; box-shadow: 0 12px 32px rgba(0, 0, 0, .35); }
+label { display: block; font-size: 14px; font-weight: bold; }
+input[type="text"], input[type="password"], input[type="email"] { width: 100%; height: 42px; margin: 6px 0 14px; padding: 0 12px; border: 1px solid #c9cedb; border-radius: 6px; font-size: 15px; }
+.error { margin: 0 0 14px; padding: 10px; border-radius: 6px; background: #fdecef; color: var(--red); font-size: 14px; }
+.back-link { display: block; margin-top: 16px; text-align: center; font-size: 14px; }
+
+/* ボタン */
+button, .button { height: 42px; padding: 0 18px; border: 0; border-radius: 6px; background: var(--blue); color: #fff; font: inherit; font-size: 14px; cursor: pointer; }
+button:hover, .button:hover { background: var(--red); }
+button:disabled { background: #b5bbc9; cursor: not-allowed; }
+.wide { width: 100%; }
+
+/* 商品一覧 */
+.page-title { margin: 32px 0 16px; text-align: center; }
+.category-buttons { margin-bottom: 24px; text-align: center; }
+.product-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.product-card { overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+.product-img { display: block; width: 100%; height: 220px; object-fit: contain; background: #fff; }
+.product-info { padding: 14px; border-top: 1px solid var(--line); }
+.product-info h3 { margin: 0; font-size: 15px; }
+.price { margin: 6px 0 12px; color: var(--red); font-size: 18px; font-weight: bold; }
+.select-btn { width: 100%; }
+
+/* カート・精算 */
+.cart-container, .pay-container { max-width: 720px; margin: 32px auto 0; padding: 28px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+.cart-title, .pay-title { margin-top: 0; }
+.cart-item { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.cart-item h3 { margin: 0; font-size: 16px; }
+.cart-price { margin: 4px 0 0; }
+.remove-btn { background: #fff; color: var(--red); border: 1px solid var(--red); }
+.remove-btn:hover { color: #fff; }
+.empty-cart { padding: 24px 0; text-align: center; color: #7b8296; }
+.checkout-container { display: flex; justify-content: space-between; align-items: center; margin-top: 20px; }
+.total { font-size: 20px; font-weight: bold; }
+.pay-list { width: 100%; border-collapse: collapse; }
+.pay-list th, .pay-list td { padding: 10px; text-align: left; border-bottom: 1px solid var(--line); }
